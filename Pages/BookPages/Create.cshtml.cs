@@ -1,12 +1,10 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
-using Microsoft.AspNetCore.Mvc.RazorPages;
-using Microsoft.EntityFrameworkCore;
 using APreutesei_Tudor_Marcel_Lab2.Models;
 
 namespace APreutesei_Tudor_Marcel_Lab2.Pages.BookPages;
 
-public class CreateModel : PageModel
+public class CreateModel : BookCategoriesPageModel
 {
     private readonly APreutesei_Tudor_Marcel_Lab2Context _context;
 
@@ -18,6 +16,10 @@ public class CreateModel : PageModel
     public IActionResult OnGet()
     {
         LoadDropdowns();
+
+        var book = new Book();
+        book.BookCategories = new List<BookCategory>();
+        PopulateAssignedCategoryData(_context, book);
         return Page();
     }
 
@@ -25,14 +27,30 @@ public class CreateModel : PageModel
     public Book Book { get; set; } = default!;
 
     // To protect from overposting attacks, see https://aka.ms/RazorPagesCRUD.
-    public async Task<IActionResult> OnPostAsync()
+    public async Task<IActionResult> OnPostAsync(string[] selectedCategories)
     {
+        var newBook = new Book();
+        newBook.BookCategories = new List<BookCategory>();
+        if (selectedCategories != null)
+        {
+            foreach (var cat in selectedCategories)
+            {
+                var catToAdd = new BookCategory
+                {
+                    CategoryID = int.Parse(cat)
+                };
+                newBook.BookCategories.Add(catToAdd);
+            }
+        }
+
         if (!ModelState.IsValid)
         {
             LoadDropdowns();
+            PopulateAssignedCategoryData(_context, newBook);
             return Page();
         }
 
+        Book.BookCategories = newBook.BookCategories;
         _context.Book.Add(Book);
         await _context.SaveChangesAsync();
 

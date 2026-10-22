@@ -8,9 +8,18 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Pages\Index.cshtml.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Remove="Pages\Index.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Folder Include="Pages\BookPages\" />
     <Folder Include="Pages\AuthorPages\" />
     <Folder Include="Pages\PublisherPages\" />
+    <Folder Include="Pages\CategoryPages\" />
   </ItemGroup>
 
   <ItemGroup>

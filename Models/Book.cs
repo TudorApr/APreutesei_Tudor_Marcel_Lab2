@@ -22,5 +22,8 @@ namespace APreutesei_Tudor_Marcel_Lab2.Models
 
         public int? PublisherID { get; set; }
         public Publisher? Publisher { get; set; }
+
+        [Display(Name = "Categories")]
+        public ICollection<BookCategory>? BookCategories { get; set; }
     }
 }

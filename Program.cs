@@ -19,6 +19,15 @@ if (!app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
+// Cultura en-US pentru ca preturile sa foloseasca punctul zecimal (compatibil cu validarea jQuery)
+var culture = new System.Globalization.CultureInfo("en-US");
+app.UseRequestLocalization(new Microsoft.AspNetCore.Builder.RequestLocalizationOptions
+{
+    DefaultRequestCulture = new Microsoft.AspNetCore.Localization.RequestCulture(culture),
+    SupportedCultures = [culture],
+    SupportedUICultures = [culture]
+});
+
 app.UseRouting();
 
 app.UseAuthorization();
