@@ -35,9 +35,6 @@ public class EditModel : BookCategoriesPageModel
             return NotFound();
         }
         Book = book;
-
-        //apelam PopulateAssignedCategoryData pentru a obtine informatiile necesare checkbox-
-        //urilor folosind clasa AssignedCategoryData
         PopulateAssignedCategoryData(_context, Book);
         LoadDropdowns();
         return Page();
@@ -72,8 +69,6 @@ public class EditModel : BookCategoriesPageModel
             return RedirectToPage("./Index");
         }
 
-        //Apelam UpdateBookCategories pentru a aplica informatiile din checkboxuri la entitatea Books care
-        //este editata
         UpdateBookCategories(_context, selectedCategories, bookToUpdate);
         PopulateAssignedCategoryData(_context, bookToUpdate);
         LoadDropdowns();

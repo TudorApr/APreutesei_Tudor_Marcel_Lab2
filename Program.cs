@@ -1,3 +1,5 @@
+using System.Globalization;
+using Microsoft.AspNetCore.Localization;
 using Microsoft.EntityFrameworkCore;
 var builder = WebApplication.CreateBuilder(args);
 var connectionString = builder.Configuration.GetConnectionString("APreutesei_Tudor_Marcel_Lab2Context") ?? throw new InvalidOperationException("Connection string 'APreutesei_Tudor_Marcel_Lab2Context' not found.");
@@ -19,13 +21,12 @@ if (!app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-// Cultura en-US pentru ca preturile sa foloseasca punctul zecimal (compatibil cu validarea jQuery)
-var culture = new System.Globalization.CultureInfo("en-US");
-app.UseRequestLocalization(new Microsoft.AspNetCore.Builder.RequestLocalizationOptions
+var culture = new CultureInfo("en-US");
+app.UseRequestLocalization(new RequestLocalizationOptions
 {
-    DefaultRequestCulture = new Microsoft.AspNetCore.Localization.RequestCulture(culture),
-    SupportedCultures = [culture],
-    SupportedUICultures = [culture]
+    DefaultRequestCulture = new RequestCulture(culture),
+    SupportedCultures = new List<CultureInfo> { culture },
+    SupportedUICultures = new List<CultureInfo> { culture }
 });
 
 app.UseRouting();
