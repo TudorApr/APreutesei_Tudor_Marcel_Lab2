@@ -2,15 +2,15 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
-using Ana_Stefan_Lab2.Models;
+using APreutesei_Tudor_Marcel_Lab2.Models;
 
-namespace Ana_Stefan_Lab2.Pages.BookPages;
+namespace APreutesei_Tudor_Marcel_Lab2.Pages.BookPages;
 
 public class CreateModel : PageModel
 {
-    private readonly Ana_Stefan_Lab2Context _context;
+    private readonly APreutesei_Tudor_Marcel_Lab2Context _context;
 
-    public CreateModel(Ana_Stefan_Lab2Context context)
+    public CreateModel(APreutesei_Tudor_Marcel_Lab2Context context)
     {
         _context = context;
     }

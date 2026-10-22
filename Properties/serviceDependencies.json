@@ -2,7 +2,7 @@
   "dependencies": {
     "mssql1": {
       "type": "mssql",
-      "connectionId": "ConnectionStrings:Ana_Stefan_Lab2Context"
+      "connectionId": "ConnectionStrings:APreutesei_Tudor_Marcel_Lab2Context"
     }
   }
 }

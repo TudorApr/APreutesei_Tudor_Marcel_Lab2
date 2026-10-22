@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace Ana_Stefan_Lab2.Models
+namespace APreutesei_Tudor_Marcel_Lab2.Models
 {
     public class Publisher
     {

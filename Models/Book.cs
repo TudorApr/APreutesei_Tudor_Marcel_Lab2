@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace Ana_Stefan_Lab2.Models
+namespace APreutesei_Tudor_Marcel_Lab2.Models
 {
     public class Book
     {

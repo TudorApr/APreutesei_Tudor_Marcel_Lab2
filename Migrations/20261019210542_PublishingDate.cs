@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
-namespace Ana_Stefan_Lab2.Migrations
+namespace APreutesei_Tudor_Marcel_Lab2.Migrations
 {
     /// <inheritdoc />
     public partial class PublishingDate : Migration

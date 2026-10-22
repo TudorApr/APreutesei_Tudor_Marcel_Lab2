@@ -1,8 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 var builder = WebApplication.CreateBuilder(args);
-var connectionString = builder.Configuration.GetConnectionString("Ana_Stefan_Lab2Context") ?? throw new InvalidOperationException("Connection string 'Ana_Stefan_Lab2Context' not found.");
+var connectionString = builder.Configuration.GetConnectionString("APreutesei_Tudor_Marcel_Lab2Context") ?? throw new InvalidOperationException("Connection string 'APreutesei_Tudor_Marcel_Lab2Context' not found.");
 
-builder.Services.AddDbContext<Ana_Stefan_Lab2Context>(options => options.UseSqlServer(connectionString));
+builder.Services.AddDbContext<APreutesei_Tudor_Marcel_Lab2Context>(options => options.UseSqlServer(connectionString));
 
 // Add services to the container.
 builder.Services.AddRazorPages();

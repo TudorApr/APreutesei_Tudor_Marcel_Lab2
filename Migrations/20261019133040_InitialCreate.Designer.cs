@@ -7,9 +7,9 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 #nullable disable
 
-namespace Ana_Stefan_Lab2.Migrations
+namespace APreutesei_Tudor_Marcel_Lab2.Migrations
 {
-    [DbContext(typeof(Ana_Stefan_Lab2Context))]
+    [DbContext(typeof(APreutesei_Tudor_Marcel_Lab2Context))]
     [Migration("20261019133040_InitialCreate")]
     partial class InitialCreate
     {
@@ -23,7 +23,7 @@ namespace Ana_Stefan_Lab2.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("Ana_Stefan_Lab2.Models.Book", b =>
+            modelBuilder.Entity("APreutesei_Tudor_Marcel_Lab2.Models.Book", b =>
                 {
                     b.Property<int>("ID")
                         .ValueGeneratedOnAdd()

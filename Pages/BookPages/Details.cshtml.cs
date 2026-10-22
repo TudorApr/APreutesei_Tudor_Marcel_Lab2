@@ -1,14 +1,14 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
-using Ana_Stefan_Lab2.Models;
+using APreutesei_Tudor_Marcel_Lab2.Models;
 
-namespace Ana_Stefan_Lab2.Pages.BookPages;
+namespace APreutesei_Tudor_Marcel_Lab2.Pages.BookPages;
 
 public class DetailsModel : PageModel
 {
-    private readonly Ana_Stefan_Lab2Context _context;
-    public DetailsModel(Ana_Stefan_Lab2Context context)
+    private readonly APreutesei_Tudor_Marcel_Lab2Context _context;
+    public DetailsModel(APreutesei_Tudor_Marcel_Lab2Context context)
     {
         _context = context;
     }

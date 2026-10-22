@@ -8,9 +8,9 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 #nullable disable
 
-namespace Ana_Stefan_Lab2.Migrations
+namespace APreutesei_Tudor_Marcel_Lab2.Migrations
 {
-    [DbContext(typeof(Ana_Stefan_Lab2Context))]
+    [DbContext(typeof(APreutesei_Tudor_Marcel_Lab2Context))]
     [Migration("20261019212724_PublisherEntity")]
     partial class PublisherEntity
     {
@@ -24,7 +24,7 @@ namespace Ana_Stefan_Lab2.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("Ana_Stefan_Lab2.Models.Book", b =>
+            modelBuilder.Entity("APreutesei_Tudor_Marcel_Lab2.Models.Book", b =>
                 {
                     b.Property<int>("ID")
                         .ValueGeneratedOnAdd()
@@ -56,7 +56,7 @@ namespace Ana_Stefan_Lab2.Migrations
                     b.ToTable("Book");
                 });
 
-            modelBuilder.Entity("Ana_Stefan_Lab2.Models.Publisher", b =>
+            modelBuilder.Entity("APreutesei_Tudor_Marcel_Lab2.Models.Publisher", b =>
                 {
                     b.Property<int>("ID")
                         .ValueGeneratedOnAdd()
@@ -73,16 +73,16 @@ namespace Ana_Stefan_Lab2.Migrations
                     b.ToTable("Publisher");
                 });
 
-            modelBuilder.Entity("Ana_Stefan_Lab2.Models.Book", b =>
+            modelBuilder.Entity("APreutesei_Tudor_Marcel_Lab2.Models.Book", b =>
                 {
-                    b.HasOne("Ana_Stefan_Lab2.Models.Publisher", "Publisher")
+                    b.HasOne("APreutesei_Tudor_Marcel_Lab2.Models.Publisher", "Publisher")
                         .WithMany("Books")
                         .HasForeignKey("PublisherID");
 
                     b.Navigation("Publisher");
                 });
 
-            modelBuilder.Entity("Ana_Stefan_Lab2.Models.Publisher", b =>
+            modelBuilder.Entity("APreutesei_Tudor_Marcel_Lab2.Models.Publisher", b =>
                 {
                     b.Navigation("Books");
                 });
