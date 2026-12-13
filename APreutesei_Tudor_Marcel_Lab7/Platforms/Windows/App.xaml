@@ -1,0 +1,8 @@
+﻿<maui:MauiWinUIApplication
+    x:Class="APreutesei_Tudor_Marcel_Lab7.WinUI.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:maui="using:Microsoft.Maui"
+    xmlns:local="using:APreutesei_Tudor_Marcel_Lab7.WinUI">
+
+</maui:MauiWinUIApplication>

@@ -9,10 +9,14 @@
 
   <ItemGroup>
     <Compile Remove="Pages\Index.cshtml.cs" />
+    <Compile Remove="APreutesei_Tudor_Marcel_Lab7\**" />
   </ItemGroup>
 
   <ItemGroup>
     <Content Remove="Pages\Index.cshtml" />
+    <Content Remove="APreutesei_Tudor_Marcel_Lab7\**" />
+    <EmbeddedResource Remove="APreutesei_Tudor_Marcel_Lab7\**" />
+    <None Remove="APreutesei_Tudor_Marcel_Lab7\**" />
   </ItemGroup>
 
   <ItemGroup>
